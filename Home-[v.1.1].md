@@ -5,6 +5,7 @@ Fing-Fong is a ping pong game developed in C++ using [graphics library](https://
 
 ## Environment
 Setup the following software on your PC before using the repository,
+
 1. Microsoft Visual Studio 2010
 2. MATLAB R2015a
 3. USB webcam hardware support package for MATLAB
@@ -63,10 +64,12 @@ __A detailed description of the steps 7 and 8 can be found on [my blog](http://c
 ## Controls
 __Keyboard -__
 Player 1
+
 W    - up
 S    - down
 
 Player 2
+
 UP   - up
 DOWN - d
 
