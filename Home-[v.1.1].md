@@ -27,12 +27,12 @@ If it is not there, read through the troubleshooting section. //internal link
 
 (__NOTE__ : The already changed property shall appear Bold faced)
 ![propertyMangater](https://github.com/aniket-codedater/Fing-Fong/blob/dev-ani/wiki/propertyManager.png)
-  1. In the "VC++ directories > Executable directories", check if MATLAB bin folder path is correct or else change according to your computer. (It will be at the last)
-  2. In the "VC++ directories > Include directories", check if MATLAB extern\include folder path is correct or else change according to your computer.
-  3. In the "VC++ directories > Library directories", check if MATLAB extern\win64(or win32 depending on your MATLAB)\lib\microsoft folder path  is correct or else change according to your computer.
-  4. In Debugging, check environment as PATH=($MATLABroot)\bin\win64
-  5. In Linker, check that Enable Incremental Linking is set to NO and check the library path to Additional Library directories as in point 2.
-  6. In Linker>Input, check that the following libraries are available,
+    1. In the "VC++ directories > Executable directories", check if MATLAB bin folder path is correct or else change according to your computer. (It will be at the last)
+    2. In the "VC++ directories > Include directories", check if MATLAB extern\include folder path is correct or else change according to your computer.
+    3. In the "VC++ directories > Library directories", check if MATLAB extern\win64(or win32 depending on your MATLAB)\lib\microsoft folder path  is correct or else change according to your computer.
+    4. In Debugging, check environment as PATH=($MATLABroot)\bin\win64
+    5. In Linker, check that Enable Incremental Linking is set to NO and check the library path to Additional Library directories as in point 2.
+    6. In Linker>Input, check that the following libraries are available,
 libmx.lib;libmex.lib;libeng.lib;libmat.lib;
 (Place semi-colon at the end of each library name if you add any)  
 If all went well the MATLAB engine and Visual Studio are now linked.
