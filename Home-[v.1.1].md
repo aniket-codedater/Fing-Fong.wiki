@@ -23,12 +23,52 @@ To setup USB webcam hardware support package in MATLAB, follow the instructions 
 //image
 If it is not there, read through the troubleshooting section. //internal link
 7. Open the "MATLABdebugEnginex64.props" property sheet and check, 
-(*NOTE* : The already changed property shall appear Bold faced)
+(_NOTE_ : The already changed property shall appear Bold faced)
   1. In the "VC++ directories > Executable directories", check if MATLAB bin folder path is correct or else change according to your computer. (It will be at the last)
   2. In the "VC++ directories > Include directories", check if MATLAB extern\include folder path is correct or else change according to your computer.
-  3. In the "VC++ directories > Library directories", check if MATLAB extern\win64(win32)\lib\microsoft folder path  is correct or else change according to your computer.
+  3. In the "VC++ directories > Library directories", check if MATLAB extern\win64(or win32 depending on your MATLAB)\lib\microsoft folder path  is correct or else change according to your computer.
   4. In Debugging, check environment as PATH=($MATLABroot)\bin\win64
   5. In Linker, check that Enable Incremental Linking is set to NO and check the library path to Additional Library directories as in point 2.
   6. In Linker>Input, check that the following libraries are available,
 libmx.lib;libmex.lib;libeng.lib;libmat.lib;
 (Place semi-colon at the end of each library name if you add any)
+
+If all went well the MATLAB engine and Visual Studio are now linked.
+
+8. If MATLAB is running on 64bit platform then Visual Studio should also build files on 64bit. The Visual Studio project can be checked for 32 or 64 bit as shown in figure,
+//image
+If there is mismatch in the platform of MATLAB and Visual Studio and follow these steps,
+Click on "Project > project-name properties (this will open Property Pages dialog box)> Configuration Properties > Configuration Manager > Click on drop down menu of "Active solution platform" > New > from drop down select x64 > close" and click OK. This will setup Visual Studio on 64 bit.
+
+_A detailed description of the steps 7 and 8 can be found on [my blog](http://codedating.blogspot.in/2015/07/integrating-matlab-and-visual-studio.html)_
+
+9. In the "cam=webcam", you can edit webcam(#) where # is the camera input you are using. The line can be found in "game.cpp" Ln 68 Col 262
+//image
+10. Run the program. Certain common problems are listed in the troubleshooting section //reference link
+
+## Gameplay
+1. Run the VS2010 project by clicking the green triangular button or "Debug > Start Debugging"
+2. _Check the console window for the program status._
+3. "Loading token configuration" statement will be succeeded by MATLAB figures and GUI windows for thresholding the player token (uniquely colored object for tracking in order to play game say, some red, blue etc. ball or bottle cap).
+4. The GUI can be used to adjust brightness, contrast, smallest area covered by the object and largest area covered by the object.
+5. To feed in RGB thresholds, click on the webcam preview window "Token configuration", a snapshot is paused. Drag a rectangle on your token using mouse. This will threshold it. The binary image is shown on the right side of the window. If the binary of the token is good in shape and has less disturbance then click OK to save it or else keep adjusting other parameters.
+6. The thresholds are loaded and the game starts now. Moving the token up and down moves the red bat up or down. (default red) and UP and DOWN arrow controls blue player. (default) Press any key to start game.
+7. Press "ESC" the game will pause, then press "Y" to exit and "N" to continue.
+8. Press "R" the game will pause, then press "Y" to restart and "N" to continue.
+
+## Customizing
+1. Ln 38 and Col 1 has controller selection of the player classes. You can alter them. "camera" for Camera and "keyboard" for Keyboard
+2. You can check the class and change other attributes like name, color, size etc.
+
+## Controls
+Keyboard -
+Player 1
+W    - up
+S    - down
+
+Player 2
+UP   - up
+DOWN - d
+
+ESC  - Exit
+R    - Restart
