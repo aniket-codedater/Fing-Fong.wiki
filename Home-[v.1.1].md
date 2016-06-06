@@ -23,7 +23,7 @@ To setup USB webcam hardware support package in MATLAB, follow the instructions 
 //image
 If it is not there, read through the troubleshooting section. //internal link
 7. Open the "MATLABdebugEnginex64.props" property sheet and check, 
-(_NOTE_ : The already changed property shall appear Bold faced)
+(__NOTE__ : The already changed property shall appear Bold faced)
   1. In the "VC++ directories > Executable directories", check if MATLAB bin folder path is correct or else change according to your computer. (It will be at the last)
   2. In the "VC++ directories > Include directories", check if MATLAB extern\include folder path is correct or else change according to your computer.
   3. In the "VC++ directories > Library directories", check if MATLAB extern\win64(or win32 depending on your MATLAB)\lib\microsoft folder path  is correct or else change according to your computer.
@@ -40,7 +40,7 @@ If all went well the MATLAB engine and Visual Studio are now linked.
 If there is mismatch in the platform of MATLAB and Visual Studio and follow these steps,
 Click on "Project > project-name properties (this will open Property Pages dialog box)> Configuration Properties > Configuration Manager > Click on drop down menu of "Active solution platform" > New > from drop down select x64 > close" and click OK. This will setup Visual Studio on 64 bit.
 
-_A detailed description of the steps 7 and 8 can be found on [my blog](http://codedating.blogspot.in/2015/07/integrating-matlab-and-visual-studio.html)_
+__A detailed description of the steps 7 and 8 can be found on [my blog](http://codedating.blogspot.in/2015/07/integrating-matlab-and-visual-studio.html)__
 
 9. In the "cam=webcam", you can edit webcam(#) where # is the camera input you are using. The line can be found in "game.cpp" Ln 68 Col 262
 //image
@@ -48,7 +48,7 @@ _A detailed description of the steps 7 and 8 can be found on [my blog](http://co
 
 ## Gameplay
 1. Run the VS2010 project by clicking the green triangular button or "Debug > Start Debugging"
-2. _Check the console window for the program status._
+2. __Check the console window for the program status.__
 3. "Loading token configuration" statement will be succeeded by MATLAB figures and GUI windows for thresholding the player token (uniquely colored object for tracking in order to play game say, some red, blue etc. ball or bottle cap).
 4. The GUI can be used to adjust brightness, contrast, smallest area covered by the object and largest area covered by the object.
 5. To feed in RGB thresholds, click on the webcam preview window "Token configuration", a snapshot is paused. Drag a rectangle on your token using mouse. This will threshold it. The binary image is shown on the right side of the window. If the binary of the token is good in shape and has less disturbance then click OK to save it or else keep adjusting other parameters.
@@ -61,7 +61,7 @@ _A detailed description of the steps 7 and 8 can be found on [my blog](http://co
 2. You can check the class and change other attributes like name, color, size etc.
 
 ## Controls
-Keyboard -
+__Keyboard -__
 Player 1
 W    - up
 S    - down
