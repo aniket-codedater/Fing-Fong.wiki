@@ -23,8 +23,10 @@ To setup USB webcam hardware support package in MATLAB, follow the instructions 
 6. Go to "View > Other Windows > Property Manager", check if the "MATLABdebugEnginex64.props" property sheet is available in the "Debugx64" dropdown folder
 ![propertyPage](https://github.com/aniket-codedater/Fing-Fong/blob/dev-ani/wiki/PropertySheet.png)
 If it is not there, read through the troubleshooting section. //internal link
-7. Open the "MATLABdebugEnginex64.props" property sheet and check, 
+7. Open the "MATLABdebugEnginex64.props" property sheet and check,
+ 
 (__NOTE__ : The already changed property shall appear Bold faced)
+![propertyMangater](https://github.com/aniket-codedater/Fing-Fong/blob/dev-ani/wiki/propertyManager.png)
   1. In the "VC++ directories > Executable directories", check if MATLAB bin folder path is correct or else change according to your computer. (It will be at the last)
   2. In the "VC++ directories > Include directories", check if MATLAB extern\include folder path is correct or else change according to your computer.
   3. In the "VC++ directories > Library directories", check if MATLAB extern\win64(or win32 depending on your MATLAB)\lib\microsoft folder path  is correct or else change according to your computer.
@@ -36,8 +38,7 @@ libmx.lib;libmex.lib;libeng.lib;libmat.lib;
 
    If all went well the MATLAB engine and Visual Studio are now linked.
 
-8. If MATLAB is running on 64bit platform then Visual Studio should also build files on 64bit. The Visual Studio project can be checked for 32 or 64 bit as shown in figure,
-//image
+8. If MATLAB is running on 64bit platform then Visual Studio should also build files on 64bit. The Visual Studio project can be checked for 32 or 64 bit in the menu bar beside "Debug" button. (green arrow)
 If there is mismatch in the platform of MATLAB and Visual Studio and follow these steps,
 Click on "Project > project-name properties (this will open Property Pages dialog box)> Configuration Properties > Configuration Manager > Click on drop down menu of "Active solution platform" > New > from drop down select x64 > close" and click OK. This will setup Visual Studio on 64 bit.
 
@@ -60,7 +61,7 @@ Click on "Project > project-name properties (this will open Property Pages dialo
 ## Customizing
 1. Ln 38 and Col 1 has controller selection of the player classes. You can alter them. "camera" for Camera and "keyboard" for Keyboard
 2. You can check the class and change other attributes like name, color, size etc.
-
+![custom](https://github.com/aniket-codedater/Fing-Fong/blob/dev-ani/wiki/customize.png)
 ## Controls
 __Keyboard -__
 Player 1
