@@ -34,14 +34,14 @@ If it is not there, read through the troubleshooting section. //internal link
 libmx.lib;libmex.lib;libeng.lib;libmat.lib;
 (Place semi-colon at the end of each library name if you add any)
 
-If all went well the MATLAB engine and Visual Studio are now linked.
+   If all went well the MATLAB engine and Visual Studio are now linked.
 
 8. If MATLAB is running on 64bit platform then Visual Studio should also build files on 64bit. The Visual Studio project can be checked for 32 or 64 bit as shown in figure,
 //image
 If there is mismatch in the platform of MATLAB and Visual Studio and follow these steps,
 Click on "Project > project-name properties (this will open Property Pages dialog box)> Configuration Properties > Configuration Manager > Click on drop down menu of "Active solution platform" > New > from drop down select x64 > close" and click OK. This will setup Visual Studio on 64 bit.
 
-__A detailed description of the steps 7 and 8 can be found on [my blog](http://codedating.blogspot.in/2015/07/integrating-matlab-and-visual-studio.html)__
+   __A detailed description of the steps 7 and 8 can be found on [my blog](http://codedating.blogspot.in/2015/07/integrating-matlab-and-visual-studio.html)__
 
 9. In the "cam=webcam", you can edit webcam(#) where # is the camera input you are using. The line can be found in "game.cpp" Ln 68 Col 262
 //image
@@ -66,12 +66,15 @@ __Keyboard -__
 Player 1
 
 W    - up
+
 S    - down
 
 Player 2
 
 UP   - up
+
 DOWN - d
 
 ESC  - Exit
+
 R    - Restart
