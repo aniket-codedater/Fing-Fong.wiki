@@ -1,4 +1,4 @@
-``# Welcome to the Fing-Fong wiki!
+# Welcome to the Fing-Fong wiki!
 
 ## About Fing-Fong
 Fing-Fong is a ping pong game developed in C++ using [graphics library](https://www.cs.colorado.edu/~main/bgi/visual/) in the Visual Studio 2010 IDE and integrated with MATLAB using Engine API for C++ so that the game can be played using camera and color markers worn on fingers. The camera captured images are processed in MATLAB and coordinates of the finger are transferred form MATLAB workspace to C++ project using Engine API and hence supports two control modes - keyboard and camera.
